@@ -10,5 +10,5 @@ contact_links:
     url: https://github.com/Hyperiux-Immersion-Labs/hyperiux-components/discussions/categories/ideas
     about: Feedback that isn't a specific bug or effect request.
   - name: Security vulnerability
-    url: mailto:hello@hyperiux.com?subject=Security%20report
+    url: mailto:support@hyperiux.com?subject=Security%20report
     about: Please report security issues privately, not as a public issue.
