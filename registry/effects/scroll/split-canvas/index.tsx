@@ -648,7 +648,7 @@ function SplitCanvasComp({
  return (
  <div
  ref={containerRef}
- className="max-sm:-translate-y-20 border-r border-t border-black/20"
+ className="max-md:-translate-y-20 border-r border-t border-black/20"
  />
  );
 }

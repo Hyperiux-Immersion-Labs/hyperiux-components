@@ -1526,7 +1526,7 @@ function Menubar({
         ref={root}
         data-slot="menubar"
         className={cn(
-          "flex items-center border border-[color-mix(in_oklch,var(--hx-foreground)_25%,transparent)] bg-(--hx-background) max-[1025px]:hidden",
+          "flex max-lg:hidden items-center border border-[color-mix(in_oklch,var(--hx-foreground)_25%,transparent)] bg-(--hx-background)",
           BAR_SIZE[size],
           BAR_ROUNDED[rounded],
           className
@@ -2039,7 +2039,7 @@ function MenubarColumns({ className, ...props }: React.ComponentProps<"div">) {
     <div
       data-slot="menubar-columns"
       className={cn(
-        "grid auto-cols-fr grid-flow-col gap-6 max-[1025px]:grid-flow-row max-[1025px]:gap-0.5",
+        "grid auto-cols-fr grid-flow-col max-lg:grid-flow-row gap-6 max-lg:gap-0.5",
         className
       )}
       {...props}
@@ -2297,7 +2297,7 @@ function MobileMenubar({ children }: { children: React.ReactNode }) {
 
   return (
     <ReducedMotionConfig>
-      <div ref={root} data-slot="menubar-mobile" className="relative hidden max-[1025px]:block">
+      <div ref={root} data-slot="menubar-mobile" className="relative hidden max-lg:block">
         <button
           type="button"
           aria-expanded={open}

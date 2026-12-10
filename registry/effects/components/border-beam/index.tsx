@@ -2390,19 +2390,19 @@ export default function BorderBeam({
       className="h-full"
     >
       <div
-        className="relative flex h-full min-h-0 overflow-hidden rounded-[10px] p-9 text-white shadow-[0_26px_60px_rgba(15,23,42,0.18)] max-sm:p-7"
+        className="relative flex h-full min-h-0 overflow-hidden rounded-[10px] p-9 max-md:p-7 text-white shadow-[0_26px_60px_rgba(15,23,42,0.18)]"
         style={{ backgroundColor }}
       >
         <div className="relative z-10 flex flex-col">
           <p className="text-[0.9vw] max-md:text-[3vw] font-bold uppercase tracking-[0.12em] text-[#66D933] max-lg:text-[3vw]">
             {cardData.label}
           </p>
-          <h2 className="mt-4 text-[4.5vw] max-w-[60%] font-normal leading-[1.14] text-white max-sm:text-[6vw] max-lg:text-[7vw]">
+          <h2 className="mt-4 text-[4.5vw] max-lg:text-[7vw] max-md:text-[6vw] max-w-[60%] font-normal leading-[1.14] text-white">
             {cardData.title}
           </h2>
         </div>
 
-        <div className="absolute bottom-0 right-[-20%] h-[30vw] w-[40vw]  max-sm:right-[-44px] max-sm:scale-90 max-md:h-[50vw] max-md:w-[60vw] max-lg:h-[50vw] max-lg:w-[60vw] max-lg:right-[-10%]">
+        <div className="absolute bottom-0 right-[-20%] max-lg:right-[-10%] max-md:right-[-44px] h-[30vw] w-[40vw]  max-md:scale-90 max-md:h-[50vw] max-md:w-[60vw] max-lg:h-[50vw] max-lg:w-[60vw]">
           <img
             src="/assets/img/earbud.png"
             alt="earbud"
@@ -2410,7 +2410,7 @@ export default function BorderBeam({
           />
         </div>
 
-        <button className="absolute bottom-8 left-9 z-10 flex min-w-[158px] items-center justify-between rounded-[12px] bg-white px-4 py-3 text-left text-black shadow-[0_18px_35px_rgba(0,0,0,0.16)] max-sm:left-7">
+        <button className="absolute bottom-8 left-9 max-md:left-7 z-10 flex min-w-[158px] items-center justify-between rounded-[12px] bg-white px-4 py-3 text-left text-black shadow-[0_18px_35px_rgba(0,0,0,0.16)]">
           <span>
             <span className="block text-[0.75vw] uppercase tracking-[0.04em] text-[#8E8E93] max-md:text-[2.5vw] max-lg:text-[1.5vw]">
               {cardData.buttonLabel}

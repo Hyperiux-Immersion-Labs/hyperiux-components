@@ -394,7 +394,7 @@ function CustomNavbar({
             <div
               key={link.label}
               ref={setLinkRef(index)}
-              className="text-[6vw] max-sm:text-[11vw] max-md:text-[7vw] z-60"
+              className="text-[6vw] max-md:text-[11vw] z-60"
               style={{ opacity: 0, transform: `translateY(${linkOffsetY}px)` }}
             >
 

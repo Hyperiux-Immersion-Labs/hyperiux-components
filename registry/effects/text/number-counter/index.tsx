@@ -461,13 +461,13 @@ export default function NumberCounter({
                         Numbers That Speak for Themselves
                     </h1>
 
-                    <div className={`w-full flex flex-col md:flex-row items-stretch justify-center gap-8 ${prefersReducedMotion ? 'animate-[number-counter-static-fade_420ms_ease-out_both]' : ''}`}>
+                    <div className={`w-full flex flex-row max-md:flex-col items-stretch justify-center gap-8 ${prefersReducedMotion ? 'animate-[number-counter-static-fade_420ms_ease-out_both]' : ''}`}>
                         <div className="flex-1 min-w-65 rounded-md border border-black/10 bg-white shadow-sm p-8 flex flex-col items-center">
                             <div className="flex-1 w-full flex items-center justify-center">
                                 <NumberCounterOne
                                     key={`${replayOneKey}-${duration}-${stagger}-${textColor}`}
                                     textColor={textColor}
-                                    textSize="text-[5vw] md:text-[3.2vw]"
+                                    textSize="text-[3.2vw] max-md:text-[5vw]"
                                     fontWeight="normal"
                                     stats={[{ value: "936", suffix: "" }]}
                                     duration={duration}
@@ -490,7 +490,7 @@ export default function NumberCounter({
                                 <NumberCounterTwo
                                     key={`${replayTwoKey}-${duration}-${stagger}-${textColor}`}
                                     value="594"
-                                    textSize="text-[5vw] max-lg:text-[7vw] max-md:text-[12vw] md:text-[3.2vw]"
+                                    textSize="text-[3.2vw] max-md:text-[12vw]"
                                     color={textColor}
                                     fontWeight="normal"
                                     duration={duration}
@@ -517,7 +517,7 @@ export default function NumberCounter({
                                     stagger={stagger}
                                     fontWeight="medium"
                                     textColor={textColor}
-                                    textSize="text-[5vw] max-lg:text-[7vw] max-md:text-[12vw] md:text-[3.2vw]"
+                                    textSize="text-[3.2vw] max-md:text-[12vw]"
                                     reducedMotion={prefersReducedMotion}
                                 />
                             </div>

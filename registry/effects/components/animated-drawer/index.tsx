@@ -725,7 +725,7 @@ function DrawerContent({
             // Bleed.
             "after:pointer-events-none after:absolute after:bg-(--drawer-bleed-background,var(--color-popover)) data-[swipe-axis=x]:after:inset-y-0 data-[swipe-axis=x]:after:w-(--bleed) data-[swipe-axis=y]:after:inset-x-0 data-[swipe-axis=y]:after:h-(--bleed) data-[swipe-direction=down]:after:top-full data-[swipe-direction=left]:after:right-full data-[swipe-direction=right]:after:left-full data-[swipe-direction=up]:after:bottom-full",
             // Sizing.
-            "[--drawer-content-height:var(--drawer-height,auto)] data-[swipe-axis=x]:[--drawer-content-width:75%] data-[swipe-axis=y]:[--drawer-content-max-height:calc(100dvh-6rem)] data-[swipe-axis=y]:data-snap-points:[--drawer-content-height:100dvh] data-[swipe-axis=x]:sm:[--drawer-content-width:32rem]",
+            "[--drawer-content-height:var(--drawer-height,auto)] data-[swipe-axis=x]:[--drawer-content-width:32rem] max-md:data-[swipe-axis=x]:[--drawer-content-width:75%] data-[swipe-axis=y]:[--drawer-content-max-height:calc(100dvh-6rem)] data-[swipe-axis=y]:data-snap-points:[--drawer-content-height:100dvh]",
             // Stack.
             "[--bleed:3rem] [--peek:1rem] [--stack-height:var(--drawer-frontmost-height,var(--drawer-height,0px))] [--stack-peek-offset:max(0px,calc((var(--nested-drawers)-var(--stack-progress))*var(--peek)))] [--stack-progress:clamp(0,var(--drawer-swipe-progress),1)] [--stack-scale-base:max(0,calc(1-(var(--nested-drawers)*var(--stack-step))))] [--stack-scale:clamp(0,calc(var(--stack-scale-base)+(var(--stack-step)*var(--stack-progress))),1)] [--stack-shrink:calc(1-var(--stack-scale))] [--stack-step:0.05]",
             // Transitions.
@@ -812,7 +812,7 @@ function DrawerHeader({ className, ...props }: React.ComponentProps<"div">) {
     <div
       data-slot="drawer-header"
       className={cn(
-        "flex shrink-0 flex-col gap-1 px-6 py-4 max-sm:px-4 group-data-[swipe-axis=y]/drawer-popup:text-center md:gap-0.5 md:text-left",
+        "flex shrink-0 flex-col gap-0.5 max-md:gap-1 px-6 max-md:px-4 py-4 group-data-[swipe-axis=y]/drawer-popup:text-center text-left max-md:[text-align:inherit]",
         className
       )}
       {...props}
@@ -824,7 +824,7 @@ function DrawerFooter({ className, ...props }: React.ComponentProps<"div">) {
   return (
     <div
       data-slot="drawer-footer"
-      className={cn("mt-auto flex shrink-0 flex-col gap-2 px-6 py-4 max-sm:px-4", className)}
+      className={cn("mt-auto flex shrink-0 flex-col gap-2 px-6 max-md:px-4 py-4", className)}
       {...props}
     />
   )
@@ -952,7 +952,7 @@ function DrawerDemo(props: Partial<ControlValues>) {
                     <DrawerTitle>Next box</DrawerTitle>
                     <DrawerDescription>Pick the roast for Friday&apos;s delivery.</DrawerDescription>
                   </DrawerHeader>
-                  <div className="flex flex-col gap-3 px-6 py-2 max-sm:px-4">
+                  <div className="flex flex-col gap-3 px-6 max-md:px-4 py-2">
                     {roasts.map((roast) => (
                       <DrawerClose
                         key={roast.name}
@@ -961,7 +961,7 @@ function DrawerDemo(props: Partial<ControlValues>) {
                           <Button
                             variant="outline"
                             data-drawer-item
-                            className="group/roll h-auto justify-between gap-3 py-3 whitespace-normal transition-[color,background-color,border-color] duration-300 hover:border-(--hx-primary) hover:bg-(--hx-primary) hover:text-(--hx-primary-foreground) in-data-[theme=dark]:hover:bg-(--hx-primary) motion-reduce:transition-none max-sm:flex-col max-sm:items-start max-sm:gap-0.5"
+                            className="group/roll h-auto justify-between gap-3 max-md:gap-0.5 py-3 whitespace-normal transition-[color,background-color,border-color] duration-300 hover:border-(--hx-primary) hover:bg-(--hx-primary) hover:text-(--hx-primary-foreground) in-data-[theme=dark]:hover:bg-(--hx-primary) motion-reduce:transition-none max-md:flex-col max-md:items-start"
                           />
                         }
                       >

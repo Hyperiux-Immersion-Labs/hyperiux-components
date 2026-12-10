@@ -241,7 +241,7 @@ const DepthFlipText = ({
 
   return (
     <section
-      className={`relative flex min-h-screen w-full items-center justify-center overflow-hidden px-4 sm:px-6 ${className}`}
+      className={`relative flex min-h-screen w-full items-center justify-center overflow-hidden px-6 max-md:px-4 ${className}`}
       style={{ backgroundColor }}
     >
       <div

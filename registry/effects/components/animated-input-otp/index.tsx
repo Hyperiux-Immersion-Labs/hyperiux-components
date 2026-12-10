@@ -381,14 +381,14 @@ const SIZE: Record<InputOTPSize, string> = {
   "8": "size-8 text-sm",
   "9": "size-9 text-sm",
   // Phones: step down to size-9.
-  "10": "size-10 text-base max-[360px]:size-9",
-  "11": "size-11 text-base max-sm:size-10 max-[360px]:size-9",
-  "12": "size-12 text-lg max-sm:size-10 max-sm:text-base max-[360px]:size-9",
-  "14": "size-14 text-xl max-md:size-12 max-sm:size-10 max-sm:text-base max-[360px]:size-9",
-  "16": "size-16 text-2xl max-md:size-12 max-sm:size-10 max-sm:text-base max-[360px]:size-9",
-  "18": "size-18 text-3xl max-md:size-14 max-sm:size-10 max-sm:text-base max-[360px]:size-9",
-  "20": "size-20 text-3xl max-md:size-14 max-sm:size-10 max-sm:text-base max-[360px]:size-9",
-  "24": "size-24 text-4xl max-md:size-16 max-sm:size-10 max-sm:text-base max-[360px]:size-9",
+  "10": "size-10 text-base",
+  "11": "size-11 max-md:size-10 text-base",
+  "12": "size-12 max-md:size-10 text-lg max-md:text-base",
+  "14": "size-14 max-md:size-10 text-xl max-md:text-base",
+  "16": "size-16 max-md:size-10 text-2xl max-md:text-base",
+  "18": "size-18 max-md:size-10 text-3xl max-md:text-base",
+  "20": "size-20 max-md:size-10 text-3xl max-md:text-base",
+  "24": "size-24 max-md:size-10 text-4xl max-md:text-base",
 }
 
 /** One character each; spaces are never allowed. */
@@ -872,7 +872,7 @@ function InputOTPDemo(props: Partial<ControlValues>) {
 
   return (
     <div className="flex flex-col gap-3">
-      <div className="flex min-h-72 max-sm:min-h-56 flex-col items-center justify-center gap-4 px-4">
+      <div className="flex min-h-72 max-md:min-h-56 flex-col items-center justify-center gap-4 px-4">
         <InputOTP
           maxLength={CODE.length}
           value={code}
@@ -937,7 +937,7 @@ function InputOTPDemo(props: Partial<ControlValues>) {
           </Button>
         </div>
       </div>
-      <p className="text-center text-sm text-(--hx-muted-foreground) w-[70%] max-sm:w-full mx-auto">
+      <p className="text-center text-sm text-(--hx-muted-foreground) w-[70%] max-md:w-full mx-auto">
         Tip: the right code is {CODE}. Any other six characters shows the error, and a character
         that isn&apos;t allowed is blocked with a message.
       </p>

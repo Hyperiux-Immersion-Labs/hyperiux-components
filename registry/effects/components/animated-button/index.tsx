@@ -1260,7 +1260,7 @@ function AnimatedButton({
             } as React.CSSProperties
           }
           className={cn(
-            "group/animated-button relative isolate inline-flex h-14 w-fit cursor-pointer items-center justify-center overflow-hidden px-8 text-lg font-medium whitespace-nowrap outline-none max-[1025px]:h-12 max-[1025px]:text-base max-md:h-11",
+            "group/animated-button relative isolate inline-flex h-14 max-lg:h-12 max-md:h-11 w-fit cursor-pointer items-center justify-center overflow-hidden px-8 text-lg max-lg:text-base font-medium whitespace-nowrap outline-none",
             "focus-visible:ring-3 focus-visible:ring-(--hx-ring)/50 disabled:pointer-events-none disabled:opacity-50",
             status === "loading" && "pointer-events-none",
             plain
@@ -1271,7 +1271,7 @@ function AnimatedButton({
                   ? cn("border bg-transparent", TONES[tone].plain, TONES[tone].border)
                   : cn("border", TONES[tone].filled),
             !plain && ROUNDED[rounded],
-            !plain && "max-[1025px]:px-6 max-md:px-5",
+            !plain && "max-lg:px-6 max-md:px-5",
             // Text swaps colour as the dot passes under it
             variant === "dot-fill" &&
               cn(

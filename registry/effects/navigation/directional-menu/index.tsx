@@ -1223,7 +1223,7 @@ export default function DirectionalMenu({
             inactiveClassName=""
             navItemStyle={{ color: inactiveColor }}
             activeNavItemStyle={{ color: activeColor }}
-            navClassName="mx-auto w-full  max-w-7xl justify-center px-6 md:px-10 max-lg:translate-x-10 max-md:translate-x-0 "
+            navClassName="mx-auto w-full  max-w-7xl justify-center px-10 max-md:px-6 max-lg:translate-x-10 max-md:translate-x-0 "
             contentWrapperStyle={{ backgroundColor: menuBgColor }}
             contentWrapperClassName="p-8 border border-white/10 rounded-3xl max-md:h-[92vh] max-lg:h-[75vh]"
             animation={{

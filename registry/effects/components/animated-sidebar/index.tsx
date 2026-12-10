@@ -513,7 +513,7 @@ function Input({ className, type, ...props }: React.ComponentProps<"input">) {
       type={type}
       data-slot="input"
       className={cn(
-        "h-8 w-full min-w-0 rounded-lg border border-(--hx-input) bg-transparent px-2.5 py-1 text-base transition-colors outline-none file:inline-flex file:h-6 file:border-0 file:bg-transparent file:text-sm file:font-medium file:text-(--hx-foreground) placeholder:text-(--hx-muted-foreground) focus-visible:border-(--hx-ring) focus-visible:ring-3 focus-visible:ring-(--hx-ring)/50 disabled:pointer-events-none disabled:cursor-not-allowed disabled:bg-(--hx-input)/50 disabled:opacity-50 aria-invalid:border-(--hx-destructive) aria-invalid:ring-3 aria-invalid:ring-(--hx-destructive)/20 md:text-sm in-data-[theme=dark]:bg-(--hx-input)/30 in-data-[theme=dark]:disabled:bg-(--hx-input)/80 in-data-[theme=dark]:aria-invalid:border-(--hx-destructive)/50 in-data-[theme=dark]:aria-invalid:ring-(--hx-destructive)/40",
+        "h-8 w-full min-w-0 rounded-lg border border-(--hx-input) bg-transparent px-2.5 py-1 text-sm max-md:text-base transition-colors outline-none file:inline-flex file:h-6 file:border-0 file:bg-transparent file:text-sm file:font-medium file:text-(--hx-foreground) placeholder:text-(--hx-muted-foreground) focus-visible:border-(--hx-ring) focus-visible:ring-3 focus-visible:ring-(--hx-ring)/50 disabled:pointer-events-none disabled:cursor-not-allowed disabled:bg-(--hx-input)/50 disabled:opacity-50 aria-invalid:border-(--hx-destructive) aria-invalid:ring-3 aria-invalid:ring-(--hx-destructive)/20 in-data-[theme=dark]:bg-(--hx-input)/30 in-data-[theme=dark]:disabled:bg-(--hx-input)/80 in-data-[theme=dark]:aria-invalid:border-(--hx-destructive)/50 in-data-[theme=dark]:aria-invalid:ring-(--hx-destructive)/40",
         className
       )}
       {...props}
@@ -2315,7 +2315,7 @@ function Sidebar({
 
   return (
     <div
-      className="group peer hidden text-(--hx-sidebar-foreground) lg:block"
+      className="group peer block max-lg:hidden text-(--hx-sidebar-foreground)"
       data-state={state}
       data-collapsible={state === "collapsed" ? collapsible : ""}
       data-variant={variant}
@@ -2337,7 +2337,7 @@ function Sidebar({
         data-slot="sidebar-container"
         data-side={side}
         className={cn(
-          "fixed inset-y-0 z-10 hidden h-full w-(--sidebar-width) transition-[left,right,width] duration-400 ease-(--sidebar-ease) data-[side=left]:left-0 data-[side=left]:group-data-[collapsible=offcanvas]:left-[calc(var(--sidebar-width)*-1)] data-[side=right]:right-0 data-[side=right]:group-data-[collapsible=offcanvas]:right-[calc(var(--sidebar-width)*-1)] lg:flex",
+          "fixed inset-y-0 z-10 flex max-lg:hidden h-full w-(--sidebar-width) transition-[left,right,width] duration-400 ease-(--sidebar-ease) data-[side=left]:left-0 data-[side=left]:group-data-[collapsible=offcanvas]:left-[calc(var(--sidebar-width)*-1)] data-[side=right]:right-0 data-[side=right]:group-data-[collapsible=offcanvas]:right-[calc(var(--sidebar-width)*-1)]",
           variant === "floating" || variant === "inset"
             ? "p-2 group-data-[collapsible=icon]:w-[calc(var(--sidebar-width-icon)+(--spacing(4))+2px)]"
             : "group-data-[collapsible=icon]:w-(--sidebar-width-icon) group-data-[side=left]:border-r group-data-[side=right]:border-l",
@@ -2578,7 +2578,7 @@ function SidebarRail({ className, ...props }: React.ComponentProps<"button">) {
       }}
       title="Toggle Sidebar"
       className={cn(
-        "absolute inset-y-0 z-20 hidden w-4 transition-all ease-linear group-data-[side=left]:-right-4 group-data-[side=right]:left-0 after:absolute after:inset-y-0 after:start-1/2 after:w-[2px] hover:after:bg-(--hx-sidebar-border) sm:flex ltr:-translate-x-1/2 rtl:-translate-x-1/2",
+        "absolute inset-y-0 z-20 flex max-md:hidden w-4 transition-all ease-linear group-data-[side=left]:-right-4 group-data-[side=right]:left-0 after:absolute after:inset-y-0 after:start-1/2 after:w-[2px] hover:after:bg-(--hx-sidebar-border) ltr:-translate-x-1/2 rtl:-translate-x-1/2",
         "in-data-[side=left]:cursor-w-resize in-data-[side=right]:cursor-e-resize",
         "[[data-side=left][data-state=collapsed]_&]:cursor-e-resize [[data-side=right][data-state=collapsed]_&]:cursor-w-resize",
         "group-data-[collapsible=offcanvas]:translate-x-0 group-data-[collapsible=offcanvas]:after:left-full hover:group-data-[collapsible=offcanvas]:bg-(--hx-sidebar)",
@@ -2597,7 +2597,7 @@ function SidebarInset({ className, ...props }: React.ComponentProps<"main">) {
     <main
       data-slot="sidebar-inset"
       className={cn(
-        "relative flex w-full flex-1 flex-col bg-(--hx-background) md:peer-data-[variant=inset]:m-2 md:peer-data-[variant=inset]:ml-0 md:peer-data-[variant=inset]:rounded-xl md:peer-data-[variant=inset]:shadow-sm md:peer-data-[variant=inset]:peer-data-[state=collapsed]:ml-2",
+        "relative flex w-full flex-1 flex-col bg-(--hx-background) peer-data-[variant=inset]:m-2 max-md:peer-data-[variant=inset]:m-0 peer-data-[variant=inset]:ml-0 peer-data-[variant=inset]:rounded-xl max-md:peer-data-[variant=inset]:rounded-none peer-data-[variant=inset]:shadow-sm max-md:peer-data-[variant=inset]:shadow-none peer-data-[variant=inset]:peer-data-[state=collapsed]:ml-2 max-md:peer-data-[variant=inset]:peer-data-[state=collapsed]:ml-0",
         className
       )}
       {...props}
@@ -2756,7 +2756,7 @@ function SidebarGroupAction({
       {
         ...slotAttr("sidebar-group-action"),
         className: cn(
-          "absolute top-3.5 right-3 flex aspect-square w-5 items-center justify-center rounded-md p-0 text-(--hx-sidebar-foreground) ring-(--hx-sidebar-ring) outline-hidden transition-transform group-data-[collapsible=icon]:hidden after:absolute after:-inset-2 hover:bg-(--hx-sidebar-accent) hover:text-(--hx-sidebar-accent-foreground) focus-visible:ring-2 lg:after:hidden [&>svg]:size-4 [&>svg]:shrink-0",
+          "absolute top-3.5 right-3 flex aspect-square w-5 items-center justify-center rounded-md p-0 text-(--hx-sidebar-foreground) ring-(--hx-sidebar-ring) outline-hidden transition-transform group-data-[collapsible=icon]:hidden after:absolute after:-inset-2 hover:bg-(--hx-sidebar-accent) hover:text-(--hx-sidebar-accent-foreground) focus-visible:ring-2 after:hidden max-lg:after:block [&>svg]:size-4 [&>svg]:shrink-0",
           className
         ),
       },
@@ -3180,9 +3180,9 @@ function SidebarMenuAction({
       {
         ...slotAttr("sidebar-menu-action"),
         className: cn(
-          "absolute top-1.5 right-1 flex aspect-square w-5 items-center justify-center rounded-md p-0 text-(--hx-sidebar-foreground) ring-(--hx-sidebar-ring) outline-hidden transition-transform group-data-[collapsible=icon]:hidden peer-hover/menu-button:text-(--hx-sidebar-accent-foreground) peer-data-[size=default]/menu-button:top-1.5 peer-data-[size=lg]/menu-button:top-2.5 peer-data-[size=sm]/menu-button:top-1 after:absolute after:-inset-2 hover:bg-(--hx-sidebar-accent) hover:text-(--hx-sidebar-accent-foreground) focus-visible:ring-2 lg:after:hidden [&>svg]:size-4 [&>svg]:shrink-0",
+          "absolute top-1.5 right-1 flex aspect-square w-5 items-center justify-center rounded-md p-0 text-(--hx-sidebar-foreground) ring-(--hx-sidebar-ring) outline-hidden transition-transform group-data-[collapsible=icon]:hidden peer-hover/menu-button:text-(--hx-sidebar-accent-foreground) peer-data-[size=default]/menu-button:top-1.5 peer-data-[size=lg]/menu-button:top-2.5 peer-data-[size=sm]/menu-button:top-1 after:absolute after:-inset-2 hover:bg-(--hx-sidebar-accent) hover:text-(--hx-sidebar-accent-foreground) focus-visible:ring-2 after:hidden max-lg:after:block [&>svg]:size-4 [&>svg]:shrink-0",
           showOnHover &&
-            "group-focus-within/menu-item:opacity-100 group-hover/menu-item:opacity-100 peer-data-active/menu-button:text-(--hx-sidebar-accent-foreground) aria-expanded:opacity-100 lg:opacity-0",
+            "group-focus-within/menu-item:opacity-100 group-hover/menu-item:opacity-100 peer-data-active/menu-button:text-(--hx-sidebar-accent-foreground) aria-expanded:opacity-100 opacity-0 max-lg:opacity-100",
           className
         ),
       },
@@ -3915,7 +3915,7 @@ function SidebarShell({ children, ...props }: { children: React.ReactNode } & Pa
                   <SidebarTrigger className="m-3 border bg-(--hx-background) shadow-xs" />
                 </div>
               )}
-              <div className="flex w-full flex-1 flex-col px-10 py-8 max-[1025px]:px-8 max-md:px-4">
+              <div className="flex w-full flex-1 flex-col px-10 max-lg:px-8 max-md:px-4 py-8">
                 {children}
               </div>
             </SidebarInset>
@@ -3956,7 +3956,7 @@ function Page({ page }: { page: string }) {
       <Heading title="Sidebar">
         A collapsible side navigation.{" "}
         <span className="max-lg:hidden">Press ⌘B (Ctrl+B) or the button in the header to collapse it to icons.</span>
-        <span className="lg:hidden">Tap the button in the header to slide it in, or swipe in from the left edge.</span>
+        <span className="hidden max-lg:inline">Tap the button in the header to slide it in, or swipe in from the left edge.</span>
       </Heading>
       <ReceiveMessage />
     </div>

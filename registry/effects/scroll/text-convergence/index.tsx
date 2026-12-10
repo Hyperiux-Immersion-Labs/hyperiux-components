@@ -176,7 +176,7 @@ export default function TextConvergence({
       <div className="sticky top-0 flex h-screen items-center overflow-clip">
         <h1
           ref={textRef}
-          className="flex w-max whitespace-nowrap gap-[4vw] pl-[100vw] ! text-4xl font-bold leading-[1.1] tracking-tighter text-white sm:text-6xl lg:text-8xl xl:text-9xl"
+          className="flex w-max whitespace-nowrap gap-[4vw] pl-[100vw] ! text-9xl max-lg:text-6xl max-md:text-4xl font-bold leading-[1.1] tracking-tighter text-white"
         >
           {text}
         </h1>
@@ -217,7 +217,7 @@ export default function TextConvergence({
             </p>
 
             <h2
-              className="m-0 max-w-[14ch] text-center font-serif text-5xl font-normal leading-none tracking-[-0.03vw] text-white/92 sm:text-6xl lg:text-8xl xl:text-9xl"
+              className="m-0 max-w-[14ch] text-center font-serif text-9xl max-lg:text-6xl max-md:text-5xl font-normal leading-none tracking-[-0.03vw] text-white/92"
             >
               Words
               <br />
