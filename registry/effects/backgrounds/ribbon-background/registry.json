@@ -1,0 +1,303 @@
+{
+  "name": "ribbon-background",
+  "version": "1.0.0",
+  "changelog": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-17",
+      "summary": "Initial release",
+      "breaking": false
+    }
+  ],
+  "type": "registry:component",
+  "title": "Ribbon Background",
+  "description": "Three ribbons of light that split apart and bend toward the cursor.",
+  "category": "backgrounds",
+  "dependencies": [],
+  "registryDependencies": [],
+  "previewUrl": "/demo/ribbon-background",
+  "tier": "free",
+  "subfolder": true,
+  "main": "index.tsx",
+  "exportName": "RibbonBackground",
+  "exportKind": "default",
+  "importPath": "@/components/effects/ribbon-background",
+  "target": "src/components/effects/ribbon-background",
+  "files": [
+    {
+      "path": "index.tsx",
+      "target": "src/components/effects/ribbon-background/index.tsx"
+    }
+  ],
+  "props": [
+    {
+      "name": "firstColor",
+      "label": "First ribbon",
+      "type": "color",
+      "default": "#ff0000",
+      "description": "Colour of the first ribbon of light. Red by default.",
+      "remixer": {
+        "control": "color",
+        "group": "colour",
+        "groupTitle": "Colour"
+      }
+    },
+    {
+      "name": "secondColor",
+      "label": "Second ribbon",
+      "type": "color",
+      "default": "#00ff00",
+      "description": "Colour of the second ribbon. Green by default.",
+      "remixer": {
+        "control": "color",
+        "group": "colour",
+        "groupTitle": "Colour"
+      }
+    },
+    {
+      "name": "thirdColor",
+      "label": "Third ribbon",
+      "type": "color",
+      "default": "#0000ff",
+      "description": "Colour of the third ribbon. Blue by default.",
+      "remixer": {
+        "control": "color",
+        "group": "colour",
+        "groupTitle": "Colour"
+      }
+    },
+    {
+      "name": "backgroundColor",
+      "label": "Background",
+      "type": "color",
+      "default": "#030303",
+      "description": "Colour behind the light.",
+      "remixer": {
+        "control": "color",
+        "group": "colour",
+        "groupTitle": "Colour"
+      }
+    },
+    {
+      "name": "intensity",
+      "label": "Intensity",
+      "type": "number",
+      "default": 1,
+      "description": "Overall brightness of the light.",
+      "remixer": {
+        "control": "range",
+        "group": "colour",
+        "groupTitle": "Colour",
+        "min": 0.2,
+        "max": 2,
+        "step": 0.1
+      }
+    },
+    {
+      "name": "shape",
+      "label": "Shape",
+      "type": "string",
+      "default": "wave",
+      "description": "Shape of the wave the ribbons follow. Wave by default.",
+      "remixer": {
+        "control": "select",
+        "group": "shape",
+        "groupTitle": "Shape",
+        "options": [
+          {
+            "value": "wave",
+            "label": "Wave"
+          },
+          {
+            "value": "zigzag",
+            "label": "Zigzag"
+          },
+          {
+            "value": "steps",
+            "label": "Steps"
+          },
+          {
+            "value": "bounce",
+            "label": "Bounce"
+          },
+          {
+            "value": "double",
+            "label": "Double"
+          }
+        ]
+      }
+    },
+    {
+      "name": "thickness",
+      "label": "Ribbon thickness",
+      "type": "number",
+      "default": 1,
+      "description": "Width of each ribbon where the colours have split apart.",
+      "remixer": {
+        "control": "range",
+        "group": "shape",
+        "groupTitle": "Shape",
+        "min": 0.4,
+        "max": 2.5,
+        "step": 0.1
+      }
+    },
+    {
+      "name": "mergeThickness",
+      "label": "Merged thickness",
+      "type": "number",
+      "default": 1.8,
+      "description": "Width of the band on the left, where the ribbons overlap. Match it to Ribbon thickness for an even width.",
+      "remixer": {
+        "control": "range",
+        "group": "shape",
+        "groupTitle": "Shape",
+        "min": 0.4,
+        "max": 4,
+        "step": 0.1
+      }
+    },
+    {
+      "name": "spread",
+      "label": "Spread",
+      "type": "number",
+      "default": 1,
+      "description": "How far the ribbons split apart toward the right. 0 keeps them together.",
+      "remixer": {
+        "control": "range",
+        "group": "shape",
+        "groupTitle": "Shape",
+        "min": 0,
+        "max": 2,
+        "step": 0.1
+      }
+    },
+    {
+      "name": "waveHeight",
+      "label": "Wave height",
+      "type": "number",
+      "default": 15,
+      "description": "Height of the wave, as a percentage of the screen height.",
+      "remixer": {
+        "control": "range",
+        "group": "shape",
+        "groupTitle": "Shape",
+        "min": 0,
+        "max": 30,
+        "step": 1
+      }
+    },
+    {
+      "name": "position",
+      "label": "Position",
+      "type": "number",
+      "default": 70,
+      "description": "Where the wave sits, as a percentage from the top of the screen.",
+      "remixer": {
+        "control": "range",
+        "group": "shape",
+        "groupTitle": "Shape",
+        "min": 20,
+        "max": 90,
+        "step": 1
+      }
+    },
+    {
+      "name": "speed",
+      "label": "Speed",
+      "type": "number",
+      "default": 1,
+      "description": "How fast the wave travels. 0 holds it still.",
+      "remixer": {
+        "control": "range",
+        "group": "motion",
+        "groupTitle": "Motion",
+        "min": 0,
+        "max": 3,
+        "step": 0.1,
+        "hideWhenReducedMotion": true
+      }
+    },
+    {
+      "name": "interactive",
+      "label": "Follow cursor",
+      "type": "boolean",
+      "default": true,
+      "description": "Let the ribbons bend toward the pointer.",
+      "remixer": {
+        "control": "checkbox",
+        "group": "cursor",
+        "groupTitle": "Cursor",
+        "hideWhenReducedMotion": true
+      }
+    },
+    {
+      "name": "pointerPull",
+      "label": "Pull",
+      "type": "number",
+      "default": 0.6,
+      "description": "How strongly the ribbons reach toward the pointer. Needs Follow cursor on.",
+      "remixer": {
+        "control": "range",
+        "group": "cursor",
+        "groupTitle": "Cursor",
+        "min": 0,
+        "max": 1,
+        "step": 0.1,
+        "hideWhenReducedMotion": true,
+        "disabledWhen": {
+          "prop": "interactive",
+          "equals": false
+        }
+      }
+    },
+    {
+      "name": "pointerRadius",
+      "label": "Bend width",
+      "type": "number",
+      "default": 0.2,
+      "description": "Width of the bend around the pointer, as a share of the screen width. Needs Follow cursor on.",
+      "remixer": {
+        "control": "range",
+        "group": "cursor",
+        "groupTitle": "Cursor",
+        "min": 0.1,
+        "max": 0.5,
+        "step": 0.1,
+        "hideWhenReducedMotion": true,
+        "disabledWhen": {
+          "prop": "interactive",
+          "equals": false
+        }
+      }
+    },
+    {
+      "name": "pointerEase",
+      "label": "Follow speed",
+      "type": "number",
+      "default": 6,
+      "description": "How quickly the ribbons catch up with the pointer. Lower values trail behind it more. Needs Follow cursor on.",
+      "remixer": {
+        "control": "range",
+        "group": "cursor",
+        "groupTitle": "Cursor",
+        "min": 0.5,
+        "max": 15,
+        "step": 0.1,
+        "hideWhenReducedMotion": true,
+        "disabledWhen": {
+          "prop": "interactive",
+          "equals": false
+        }
+      }
+    }
+  ],
+  "remixer": {
+    "enabled": true,
+    "defaultOpenGroupId": "colour",
+    "layout": "panel",
+    "copyCode": {
+      "includeOnlyPublicProps": true
+    }
+  }
+}

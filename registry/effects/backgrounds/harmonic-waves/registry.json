@@ -1,0 +1,277 @@
+{
+  "name": "harmonic-waves",
+  "version": "1.0.0",
+  "changelog": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-17",
+      "summary": "Initial release",
+      "breaking": false
+    }
+  ],
+  "type": "registry:component",
+  "title": "Harmonic Waves",
+  "description": "Wavy strips of fluted glass refracting soft glows behind them.",
+  "category": "backgrounds",
+  "dependencies": [],
+  "registryDependencies": [],
+  "previewUrl": "/demo/harmonic-waves",
+  "tier": "free",
+  "subfolder": true,
+  "main": "index.tsx",
+  "exportName": "HarmonicWaves",
+  "exportKind": "default",
+  "importPath": "@/components/effects/harmonic-waves",
+  "target": "src/components/effects/harmonic-waves",
+  "files": [
+    {
+      "path": "index.tsx",
+      "target": "src/components/effects/harmonic-waves/index.tsx"
+    }
+  ],
+  "props": [
+    {
+      "name": "pointerColor",
+      "label": "Cursor glow",
+      "type": "color",
+      "default": "#7770ff",
+      "description": "Colour of the glow that follows the pointer.",
+      "remixer": {
+        "control": "color",
+        "group": "colour",
+        "groupTitle": "Colour"
+      }
+    },
+    {
+      "name": "driftColor",
+      "label": "Drifting glow",
+      "type": "color",
+      "default": "#000000",
+      "description": "Colour of the glow that drifts on its own.",
+      "remixer": {
+        "control": "color",
+        "group": "colour",
+        "groupTitle": "Colour"
+      }
+    },
+    {
+      "name": "backgroundColor",
+      "label": "Background",
+      "type": "color",
+      "default": "#05060f",
+      "description": "Colour behind the glows.",
+      "remixer": {
+        "control": "color",
+        "group": "colour",
+        "groupTitle": "Colour"
+      }
+    },
+    {
+      "name": "glowSize",
+      "label": "Glow size",
+      "type": "number",
+      "default": 0.24,
+      "description": "Size of both glows.",
+      "remixer": {
+        "control": "range",
+        "group": "colour",
+        "groupTitle": "Colour",
+        "min": 0.1,
+        "max": 1.5,
+        "step": 0.01
+      }
+    },
+    {
+      "name": "intensity",
+      "label": "Intensity",
+      "type": "number",
+      "default": 1.97,
+      "description": "Brightness of both glows.",
+      "remixer": {
+        "control": "range",
+        "group": "colour",
+        "groupTitle": "Colour",
+        "min": 0,
+        "max": 2,
+        "step": 0.01
+      }
+    },
+    {
+      "name": "density",
+      "label": "Strip density",
+      "type": "number",
+      "default": 19.5,
+      "description": "How many glass strips fill the screen.",
+      "remixer": {
+        "control": "range",
+        "group": "glass",
+        "groupTitle": "Glass",
+        "min": 4,
+        "max": 60,
+        "step": 0.5
+      }
+    },
+    {
+      "name": "waveMotion",
+      "label": "Sway",
+      "type": "number",
+      "default": 3,
+      "description": "How far the strips sway on their own. 0 keeps their shape fixed.",
+      "remixer": {
+        "control": "range",
+        "group": "glass",
+        "groupTitle": "Glass",
+        "min": 0,
+        "max": 3,
+        "step": 0.05
+      }
+    },
+    {
+      "name": "waveStrength",
+      "label": "Wave strength",
+      "type": "number",
+      "default": 1.2,
+      "description": "How much the strips bend. 0 keeps them straight.",
+      "remixer": {
+        "control": "range",
+        "group": "glass",
+        "groupTitle": "Glass",
+        "min": 0,
+        "max": 3,
+        "step": 0.05
+      }
+    },
+    {
+      "name": "refraction",
+      "label": "Refraction",
+      "type": "number",
+      "default": 0.335,
+      "description": "How far each strip shifts the light behind it.",
+      "remixer": {
+        "control": "range",
+        "group": "glass",
+        "groupTitle": "Glass",
+        "min": 0,
+        "max": 0.6,
+        "step": 0.005
+      }
+    },
+    {
+      "name": "chroma",
+      "label": "Colour fringe",
+      "type": "number",
+      "default": 0,
+      "description": "Splits the light into a faint rainbow edge.",
+      "remixer": {
+        "control": "range",
+        "group": "glass",
+        "groupTitle": "Glass",
+        "min": 0,
+        "max": 0.5,
+        "step": 0.005
+      }
+    },
+    {
+      "name": "highlight",
+      "label": "Highlight",
+      "type": "number",
+      "default": 0.21,
+      "description": "Brightness of the crisp edge on each strip.",
+      "remixer": {
+        "control": "range",
+        "group": "glass",
+        "groupTitle": "Glass",
+        "min": 0,
+        "max": 1.5,
+        "step": 0.01
+      }
+    },
+    {
+      "name": "shading",
+      "label": "Shading",
+      "type": "number",
+      "default": 0.1,
+      "description": "How dark each strip gets toward its shaded edge.",
+      "remixer": {
+        "control": "range",
+        "group": "glass",
+        "groupTitle": "Glass",
+        "min": 0,
+        "max": 1,
+        "step": 0.01
+      }
+    },
+    {
+      "name": "cursorBend",
+      "label": "Bend",
+      "type": "number",
+      "default": 0.14,
+      "description": "How far the strips bulge around the pointer. Negative values pull them in.",
+      "remixer": {
+        "control": "range",
+        "group": "cursor",
+        "groupTitle": "Cursor",
+        "min": -0.3,
+        "max": 0.3,
+        "step": 0.01,
+        "hideWhenReducedMotion": true
+      }
+    },
+    {
+      "name": "bendRadius",
+      "label": "Bend radius",
+      "type": "number",
+      "default": 0.8,
+      "description": "Size of the area around the pointer where the strips bend, as a share of the screen height.",
+      "remixer": {
+        "control": "range",
+        "group": "cursor",
+        "groupTitle": "Cursor",
+        "min": 0.05,
+        "max": 0.8,
+        "step": 0.01,
+        "hideWhenReducedMotion": true
+      }
+    },
+    {
+      "name": "speed",
+      "label": "Speed",
+      "type": "number",
+      "default": 0.85,
+      "description": "How fast the strips sway and the drifting glow moves. 0 holds them still.",
+      "remixer": {
+        "control": "range",
+        "group": "motion",
+        "groupTitle": "Motion",
+        "min": 0,
+        "max": 5,
+        "step": 0.05,
+        "hideWhenReducedMotion": true
+      }
+    },
+    {
+      "name": "pointerEase",
+      "label": "Follow speed",
+      "type": "number",
+      "default": 4.5,
+      "description": "How quickly the cursor glow catches up with the pointer.",
+      "remixer": {
+        "control": "range",
+        "group": "motion",
+        "groupTitle": "Motion",
+        "min": 0.5,
+        "max": 15,
+        "step": 0.1,
+        "hideWhenReducedMotion": true
+      }
+    }
+  ],
+  "remixer": {
+    "enabled": true,
+    "defaultOpenGroupId": "colour",
+    "layout": "panel",
+    "copyCode": {
+      "includeOnlyPublicProps": true
+    }
+  }
+}

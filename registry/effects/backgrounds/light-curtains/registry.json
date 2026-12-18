@@ -1,0 +1,340 @@
+{
+  "name": "light-curtains",
+  "version": "1.0.0",
+  "changelog": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-17",
+      "summary": "Initial release",
+      "breaking": false
+    }
+  ],
+  "type": "registry:component",
+  "title": "Light Curtains",
+  "description": "Vertical beams of light that breathe and gather around the cursor.",
+  "category": "backgrounds",
+  "dependencies": [],
+  "registryDependencies": [],
+  "previewUrl": "/demo/light-curtains",
+  "tier": "free",
+  "subfolder": true,
+  "main": "index.tsx",
+  "exportName": "LightCurtains",
+  "exportKind": "default",
+  "importPath": "@/components/effects/light-curtains",
+  "target": "src/components/effects/light-curtains",
+  "files": [
+    {
+      "path": "index.tsx",
+      "target": "src/components/effects/light-curtains/index.tsx"
+    }
+  ],
+  "props": [
+    {
+      "name": "backgroundColor",
+      "label": "Background",
+      "type": "color",
+      "default": "#02021a",
+      "description": "Colour of the dark parts of the curtain.",
+      "remixer": {
+        "control": "color",
+        "group": "colour",
+        "groupTitle": "Colour"
+      }
+    },
+    {
+      "name": "chromatic",
+      "label": "Chromatic",
+      "type": "boolean",
+      "default": true,
+      "description": "Spreads a spectrum of hues across the beams instead of the three colours below.",
+      "remixer": {
+        "control": "checkbox",
+        "group": "colour",
+        "groupTitle": "Colour"
+      }
+    },
+    {
+      "name": "hueShift",
+      "label": "Hue",
+      "type": "number",
+      "default": 0,
+      "description": "Where on the colour wheel the spectrum starts. Needs Chromatic on.",
+      "remixer": {
+        "control": "range",
+        "group": "colour",
+        "groupTitle": "Colour",
+        "min": 0,
+        "max": 1,
+        "step": 0.01,
+        "disabledWhen": {
+          "prop": "chromatic",
+          "equals": false
+        }
+      }
+    },
+    {
+      "name": "hueRange",
+      "label": "Spectrum width",
+      "type": "number",
+      "default": 0.4,
+      "description": "How many hues fit across the screen. 0 gives a single colour. Needs Chromatic on.",
+      "remixer": {
+        "control": "range",
+        "group": "colour",
+        "groupTitle": "Colour",
+        "min": 0,
+        "max": 3,
+        "step": 0.05,
+        "disabledWhen": {
+          "prop": "chromatic",
+          "equals": false
+        }
+      }
+    },
+    {
+      "name": "deepColor",
+      "label": "Deep",
+      "type": "color",
+      "default": "#0b2a8f",
+      "description": "Colour of the dimmest light. Needs Chromatic off.",
+      "remixer": {
+        "control": "color",
+        "group": "colour",
+        "groupTitle": "Colour",
+        "disabledWhen": {
+          "prop": "chromatic",
+          "equals": true
+        }
+      }
+    },
+    {
+      "name": "lightColor",
+      "label": "Light",
+      "type": "color",
+      "default": "#2f74ff",
+      "description": "Colour of the main light. Needs Chromatic off.",
+      "remixer": {
+        "control": "color",
+        "group": "colour",
+        "groupTitle": "Colour",
+        "disabledWhen": {
+          "prop": "chromatic",
+          "equals": true
+        }
+      }
+    },
+    {
+      "name": "peakColor",
+      "label": "Peak",
+      "type": "color",
+      "default": "#a9c6ff",
+      "description": "Colour of the brightest highlights. Needs Chromatic off.",
+      "remixer": {
+        "control": "color",
+        "group": "colour",
+        "groupTitle": "Colour",
+        "disabledWhen": {
+          "prop": "chromatic",
+          "equals": true
+        }
+      }
+    },
+    {
+      "name": "dispersion",
+      "label": "Dispersion",
+      "type": "number",
+      "default": 0.057,
+      "description": "Splits each beam's red, green and blue apart, so stripe edges fringe like light through a prism.",
+      "remixer": {
+        "control": "range",
+        "group": "colour",
+        "groupTitle": "Colour",
+        "min": 0,
+        "max": 0.06,
+        "step": 0.001
+      }
+    },
+    {
+      "name": "stripeWidth",
+      "label": "Stripe width",
+      "type": "number",
+      "default": 0.055,
+      "description": "Width of each stripe of light.",
+      "remixer": {
+        "control": "range",
+        "group": "stripes",
+        "groupTitle": "Stripes",
+        "min": 0.01,
+        "max": 0.3,
+        "step": 0.005
+      }
+    },
+    {
+      "name": "softness",
+      "label": "Stripe blur",
+      "type": "number",
+      "default": 0.91,
+      "description": "How softly neighbouring stripes blend into each other.",
+      "remixer": {
+        "control": "range",
+        "group": "stripes",
+        "groupTitle": "Stripes",
+        "min": 0,
+        "max": 1,
+        "step": 0.01
+      }
+    },
+    {
+      "name": "edges",
+      "label": "Edge lines",
+      "type": "number",
+      "default": 0.69,
+      "description": "Brightness of the thin lines between stripes.",
+      "remixer": {
+        "control": "range",
+        "group": "stripes",
+        "groupTitle": "Stripes",
+        "min": 0,
+        "max": 1.5,
+        "step": 0.01
+      }
+    },
+    {
+      "name": "spread",
+      "label": "Light spread",
+      "type": "number",
+      "default": 0.33,
+      "description": "How wide the bright area around the pointer is.",
+      "remixer": {
+        "control": "range",
+        "group": "light",
+        "groupTitle": "Light",
+        "min": 0.1,
+        "max": 2,
+        "step": 0.01
+      }
+    },
+    {
+      "name": "ambient",
+      "label": "Ambient",
+      "type": "number",
+      "default": 0,
+      "description": "How visible the curtain stays away from the pointer.",
+      "remixer": {
+        "control": "range",
+        "group": "light",
+        "groupTitle": "Light",
+        "min": 0,
+        "max": 1,
+        "step": 0.01
+      }
+    },
+    {
+      "name": "intensity",
+      "label": "Intensity",
+      "type": "number",
+      "default": 1.22,
+      "description": "Overall brightness of the light.",
+      "remixer": {
+        "control": "range",
+        "group": "light",
+        "groupTitle": "Light",
+        "min": 0,
+        "max": 2,
+        "step": 0.01
+      }
+    },
+    {
+      "name": "grain",
+      "label": "Grain",
+      "type": "number",
+      "default": 0.13,
+      "description": "Amount of film grain.",
+      "remixer": {
+        "control": "range",
+        "group": "light",
+        "groupTitle": "Light",
+        "min": 0,
+        "max": 0.2,
+        "step": 0.005
+      }
+    },
+    {
+      "name": "speed",
+      "label": "Speed",
+      "type": "number",
+      "default": 1.2,
+      "description": "How fast the stripes brighten and dim. 0 holds them still.",
+      "remixer": {
+        "control": "range",
+        "group": "motion",
+        "groupTitle": "Motion",
+        "min": 0,
+        "max": 5,
+        "step": 0.05,
+        "hideWhenReducedMotion": true
+      }
+    },
+    {
+      "name": "hueDrift",
+      "label": "Hue drift",
+      "type": "number",
+      "default": 0.02,
+      "description": "How fast the spectrum cycles through the colour wheel. Negative values cycle the other way. Needs Chromatic on.",
+      "remixer": {
+        "control": "range",
+        "group": "motion",
+        "groupTitle": "Motion",
+        "min": -0.2,
+        "max": 0.2,
+        "step": 0.005,
+        "hideWhenReducedMotion": true,
+        "disabledWhen": {
+          "prop": "chromatic",
+          "equals": false
+        }
+      }
+    },
+    {
+      "name": "drift",
+      "label": "Drift",
+      "type": "number",
+      "default": 0.01,
+      "description": "How fast the stripes slide sideways. Negative values slide the other way.",
+      "remixer": {
+        "control": "range",
+        "group": "motion",
+        "groupTitle": "Motion",
+        "min": -0.3,
+        "max": 0.3,
+        "step": 0.005,
+        "hideWhenReducedMotion": true
+      }
+    },
+    {
+      "name": "pointerEase",
+      "label": "Follow speed",
+      "type": "number",
+      "default": 1.2,
+      "description": "How quickly the light catches up with the pointer.",
+      "remixer": {
+        "control": "range",
+        "group": "motion",
+        "groupTitle": "Motion",
+        "min": 0.3,
+        "max": 15,
+        "step": 0.1,
+        "hideWhenReducedMotion": true
+      }
+    }
+  ],
+  "remixer": {
+    "enabled": true,
+    "defaultOpenGroupId": "colour",
+    "layout": "panel",
+    "copyCode": {
+      "includeOnlyPublicProps": true
+    }
+  }
+}

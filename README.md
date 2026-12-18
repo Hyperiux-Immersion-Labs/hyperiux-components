@@ -6,7 +6,7 @@
 
 **A collection of high-quality animation and interaction effects for Next.js - designed by [Hyperiux](https://hyperiux.com).**
 
-170+ effects in total - 80+ free and open source, 90+ pro effects available with a [Pro subscription](https://vault.hyperiux.com/pricing). The CLI installs source code directly into your project - you own what you install.
+190+ effects in total - 75+ free and open source, 110+ pro effects available with a [Pro subscription](https://vault.hyperiux.com/pricing). The CLI installs source code directly into your project - you own what you install.
 
 <table>
   <tr>
@@ -77,14 +77,14 @@ Every install needs a Hyperiux account - [create a free one](https://vault.hyper
 npx hyperiux login
 ```
 
-**80+ free effects** - any account (3 a day on Free):
+**75+ free effects** - any account (3 a day on Free):
 ```bash
 npx hyperiux add rotation-slider
 npx hyperiux add spider-particles
 npx hyperiux add phantom-image-trail
 ```
 
-**90+ pro effects** - require a [Pro subscription](https://vault.hyperiux.com/pricing):
+**110+ pro effects** - require a [Pro subscription](https://vault.hyperiux.com/pricing):
 ```bash
 npx hyperiux add grid-tunnel
 ```
@@ -105,7 +105,7 @@ Letter-level and line-level reveal animations - blur, scramble, stagger, perspec
 ### Backgrounds
 Ambient canvas and particle backgrounds that sit behind content without competing for attention.
 
-`arc-light` · `ascii-band` · `aurora-ribbon` · `dot-transition` · `dotted-grid` · `moss-grid` · `opal-flow` · `spider-particles`
+`arc-light` · `ascii-band` · `aurora-ribbon` · `dot-transition` · `dotted-grid` · `harmonic-waves` · `light-curtains` · `moss-grid` · `opal-flow` · `ribbon-background` · `spider-particles`
 
 ### Buttons
 Interactive button treatments - fill sweeps, metallic sheens, shiny highlights, and scramble-on-hover text.

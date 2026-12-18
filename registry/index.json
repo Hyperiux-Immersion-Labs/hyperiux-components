@@ -673,5 +673,32 @@
     "registryPath": "registry/effects/backgrounds/opal-flow/registry.json",
     "importPath": "@/components/effects/opal-flow",
     "target": "src/components/effects/opal-flow"
+  },
+  {
+    "name": "ribbon-background",
+    "title": "Ribbon Background",
+    "category": "backgrounds",
+    "type": "registry:component",
+    "registryPath": "registry/effects/backgrounds/ribbon-background/registry.json",
+    "importPath": "@/components/effects/ribbon-background",
+    "target": "src/components/effects/ribbon-background"
+  },
+  {
+    "name": "harmonic-waves",
+    "title": "Harmonic Waves",
+    "category": "backgrounds",
+    "type": "registry:component",
+    "registryPath": "registry/effects/backgrounds/harmonic-waves/registry.json",
+    "importPath": "@/components/effects/harmonic-waves",
+    "target": "src/components/effects/harmonic-waves"
+  },
+  {
+    "name": "light-curtains",
+    "title": "Light Curtains",
+    "category": "backgrounds",
+    "type": "registry:component",
+    "registryPath": "registry/effects/backgrounds/light-curtains/registry.json",
+    "importPath": "@/components/effects/light-curtains",
+    "target": "src/components/effects/light-curtains"
   }
 ]
