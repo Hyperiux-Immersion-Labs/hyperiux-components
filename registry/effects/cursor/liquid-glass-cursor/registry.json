@@ -1,11 +1,23 @@
 {
   "name": "liquid-glass-cursor",
-  "version": "1.1.0",
+  "version": "2.1.0",
   "changelog": [
     {
-      "version": "1.1.0",
+      "version": "2.1.0",
       "date": "2026-08-26",
-      "summary": "Rebuilt as a magnifying glass-lens wrapper with chromatic-aberration SVG refraction over live wrapped content, replacing the previous GSAP hover-morph cursor API",
+      "summary": "Restore hover shape morphing (circle -> pill on data-cursor button/text targets) on top of the magnifying lens",
+      "breaking": false
+    },
+    {
+      "version": "2.0.0",
+      "date": "2026-08-26",
+      "summary": "Rebuilt as a magnifying glass-lens wrapper with chromatic-aberration SVG refraction over live wrapped content; replaces the GSAP hover-morph cursor API (baseSize/textHoverSize/distortionScale/blurAmount/brightness/borderColor/maxButtonWidth/maxButtonHeight) with a children-based wrapper API (size/magnification/distortion/aberration/className)",
+      "breaking": false
+    },
+    {
+      "version": "1.1.0",
+      "date": "2026-07-22",
+      "summary": "reduce-motion applied",
       "breaking": false
     },
     {

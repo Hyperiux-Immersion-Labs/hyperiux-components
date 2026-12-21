@@ -1,7 +1,13 @@
 {
   "name": "flickering-text",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "changelog": [
+    {
+      "version": "1.0.1",
+      "date": "2026-11-02",
+      "summary": "Registry fontSize default corrected to 9vw to match the component.",
+      "breaking": false
+    },
     {
       "version": "1.0.0",
       "date": "2026-08-18",
@@ -53,11 +59,15 @@
       "name": "glowColor",
       "type": "string",
       "default": "#ffffff",
-      "description": "Glow color when bloom is enabled.",
+      "description": "Glow color when bloom is enabled. Needs Glow on.",
       "remixer": {
         "control": "color",
         "group": "colors",
-        "groupTitle": "Colors"
+        "groupTitle": "Colors",
+        "disabledWhen": {
+          "prop": "glow",
+          "equals": false
+        }
       }
     },
     {
@@ -71,7 +81,8 @@
         "groupTitle": "Motion",
         "min": 0.2,
         "max": 8,
-        "step": 0.1
+        "step": 0.1,
+        "hideWhenReducedMotion": true
       }
     },
     {
@@ -85,7 +96,8 @@
         "groupTitle": "Motion",
         "min": 0,
         "max": 1,
-        "step": 0.01
+        "step": 0.01,
+        "hideWhenReducedMotion": true
       }
     },
     {
@@ -99,7 +111,8 @@
         "groupTitle": "Motion",
         "min": 0,
         "max": 1,
-        "step": 0.01
+        "step": 0.01,
+        "hideWhenReducedMotion": true
       }
     },
     {
@@ -113,7 +126,8 @@
         "groupTitle": "Motion",
         "min": -1,
         "max": 1,
-        "step": 0.01
+        "step": 0.01,
+        "hideWhenReducedMotion": true
       }
     },
     {
@@ -127,41 +141,52 @@
         "groupTitle": "Motion",
         "min": -1,
         "max": 1,
-        "step": 0.01
+        "step": 0.01,
+        "hideWhenReducedMotion": true
       }
     },
     {
       "name": "glowIntensity",
       "type": "number",
       "default": 1,
-      "description": "Glow strength when bloom is enabled.",
+      "description": "Glow strength when bloom is enabled. Needs Glow on.",
       "remixer": {
         "control": "range",
         "group": "motion",
         "groupTitle": "Motion",
         "min": 0,
         "max": 2,
-        "step": 0.05
+        "step": 0.05,
+        "disabledWhen": {
+          "prop": "glow",
+          "equals": false
+        },
+        "hideWhenReducedMotion": true
       }
     },
     {
       "name": "glowRadius",
       "type": "number",
       "default": 1,
-      "description": "Glow spread multiplier.",
+      "description": "Glow spread multiplier. Needs Glow on.",
       "remixer": {
         "control": "range",
         "group": "motion",
         "groupTitle": "Motion",
         "min": 0.25,
         "max": 3,
-        "step": 0.05
+        "step": 0.05,
+        "disabledWhen": {
+          "prop": "glow",
+          "equals": false
+        },
+        "hideWhenReducedMotion": true
       }
     },
     {
       "name": "fontSize",
       "type": "number | string",
-      "default": "10vw",
+      "default": "9vw",
       "description": "Font size for the text.",
       "remixer": {
         "control": "text",
@@ -193,7 +218,8 @@
       "remixer": {
         "control": "checkbox",
         "group": "motion",
-        "groupTitle": "Motion"
+        "groupTitle": "Motion",
+        "hideWhenReducedMotion": true
       }
     }
   ],
