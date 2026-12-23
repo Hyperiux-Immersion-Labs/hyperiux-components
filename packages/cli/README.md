@@ -5,7 +5,7 @@
 
 **A collection of high-quality animation and interaction effects for Next.js - designed by [Hyperiux](https://hyperiux.com).**
 
-190+ effects in total - 75+ free and open source, 110+ pro effects available with a [Pro subscription](https://vault.hyperiux.com/pricing). The CLI installs source code directly into your project - you own what you install.
+180+ effects in total - 70+ free and open source, 105+ pro effects available with a [Pro subscription](https://vault.hyperiux.com/pricing). The CLI installs source code directly into your project - you own what you install.
 
 <table>
   <tr>
@@ -76,14 +76,14 @@ Every install needs a Hyperiux account - [create a free one](https://vault.hyper
 npx hyperiux login
 ```
 
-**75+ free effects** - any account (3 a day on Free):
+**70+ free effects** - any account (3 a day on Free):
 ```bash
 npx hyperiux add rotation-slider
 npx hyperiux add spider-particles
 npx hyperiux add phantom-image-trail
 ```
 
-**110+ pro effects** - require a [Pro subscription](https://vault.hyperiux.com/pricing):
+**105+ pro effects** - require a [Pro subscription](https://vault.hyperiux.com/pricing):
 ```bash
 npx hyperiux add grid-tunnel
 ```
@@ -124,7 +124,7 @@ Scroll-driven animations built on GSAP ScrollTrigger - parallax galleries, pinne
 ### Components
 Small, self-contained UI pieces - accordions, counters, timelines, hover-driven lists, and animated takes on the everyday UI kit (dialogs, drawers, date pickers, tabs and more).
 
-`animated-faq` · `border-beam` · `gooey-counter` · `gsap-flip-card` · `animated-dialog` · `animated-date-picker` · `animated-drawer` · `animated-tabs-bar` · [+more](https://vault.hyperiux.com/effects/components)
+`animated-faq` · `border-beam` · `gooey-counter` · `animated-dialog` · `animated-date-picker` · `animated-drawer` · `animated-tabs-bar` · [+more](https://vault.hyperiux.com/effects/components)
 
 ### Navigation
 Menus and navbars with desktop and mobile interaction patterns.

@@ -57,7 +57,6 @@ const EFFECTS = [
   "stack-loader",
   "sticky-content-wrapper",
   "text-convergence",
-  "zoom-slider",
 ];
 
 const COMBOS = [

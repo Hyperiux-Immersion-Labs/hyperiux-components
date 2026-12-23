@@ -112,36 +112,28 @@ export default function LinkButton({
   }`;
 
   return (
-    <>
-      <a
-        href={href}
-        {...linkProps}
-        {...restProps}
-        onClick={onLinkClick}
-        className={`group block w-fit cursor-pointer scale-150 text-[1.1vw] leading-[1.2] duration-300 text-(--link-text-color) hover:text-(--link-hover-color) max-lg:text-[4vw] max-md:text-[6.5vw] ${className}`}
-        style={mergedStyle}
-      >
-        <div className="flex items-center justify-start gap-2">
-          <span
-            className={underlineClassNames}
-            style={{
-              visibility: hasMeasuredViewport ? "visible" : "hidden",
-            }}
-          >
-            {displayText}
-          </span>
+    <a
+      href={href}
+      {...linkProps}
+      {...restProps}
+      onClick={onLinkClick}
+      className={`group block w-fit cursor-pointer scale-150 text-[1.1vw] leading-[1.2] duration-300 text-(--link-text-color) hover:text-(--link-hover-color) max-lg:text-[4vw] max-md:text-[6.5vw] ${className}`}
+      style={mergedStyle}
+    >
+      <div className="flex items-center justify-start gap-2">
+        <span
+          className={underlineClassNames}
+          style={{
+            visibility: hasMeasuredViewport ? "visible" : "hidden",
+          }}
+        >
+          {displayText}
+        </span>
 
-          <span className="sr-only">About {href}</span>
+        <span className="sr-only">About {href}</span>
 
-          {showIcon && Icon && <Icon className={iconClassNames} />}
-        </div>
-      </a>
-
-      <style jsx>{`
-        li :global(.btn-link-line)::after {
-          bottom: -20%;
-        }
-      `}</style>
-    </>
+        {showIcon && Icon && <Icon className={iconClassNames} />}
+      </div>
+    </a>
   );
 }

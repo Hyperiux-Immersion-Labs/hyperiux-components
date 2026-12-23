@@ -34,7 +34,7 @@ const sampleItems = [
   { name: "link-button", category: "buttons", categories: ["buttons"], dependencies: [], version: "1.0.0", tier: "pro" },
   // No tier field at all - simulates a stale/partial registry deployment;
   // must fall back to "free" rather than omitting the field or crashing.
-  { name: "zoom-slider", category: "carousels", categories: ["carousels"], dependencies: ["gsap"], version: "1.0.0" },
+  { name: "arc-flow-carousel", category: "carousels", categories: ["carousels"], dependencies: ["gsap"], version: "1.0.0" },
 ];
 
 describe("hyperiux_list_effects", () => {
@@ -100,7 +100,7 @@ describe("hyperiux_list_effects", () => {
       "spider-particles": "pro",
       "arrow-fill-button": "free",
       "link-button": "pro",
-      "zoom-slider": "free",
+      "arc-flow-carousel": "free",
     });
   });
 });

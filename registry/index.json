@@ -72,24 +72,6 @@
     "target": "src/components/effects/shiny-button"
   },
   {
-    "name": "zoom-slider",
-    "title": "Zoom Slider",
-    "category": "carousels",
-    "type": "registry:component",
-    "registryPath": "registry/effects/carousels/zoom-slider/registry.json",
-    "importPath": "@/components/effects/zoom-slider",
-    "target": "src/components/effects/zoom-slider"
-  },
-  {
-    "name": "parallax-strip-slider",
-    "title": "Parallax Strip Slider",
-    "category": "carousels",
-    "type": "registry:component",
-    "registryPath": "registry/effects/carousels/parallax-strip-slider/registry.json",
-    "importPath": "@/components/effects/parallax-strip-slider",
-    "target": "src/components/effects/parallax-strip-slider"
-  },
-  {
     "name": "arc-flow-carousel",
     "title": "Arc Flow Carousel",
     "category": "carousels",
@@ -144,15 +126,6 @@
     "target": "src/components/effects/hover-stack"
   },
   {
-    "name": "information-drawer",
-    "title": "Information Drawer",
-    "category": "components",
-    "type": "registry:component",
-    "registryPath": "registry/effects/components/information-drawer/registry.json",
-    "importPath": "@/components/effects/information-drawer",
-    "target": "src/components/effects/information-drawer"
-  },
-  {
     "name": "timeline",
     "title": "Timeline",
     "category": "components",
@@ -169,15 +142,6 @@
     "registryPath": "registry/effects/components/border-beam/registry.json",
     "importPath": "@/components/effects/border-beam",
     "target": "src/components/effects/border-beam"
-  },
-  {
-    "name": "gsap-flip-card",
-    "title": "GSAP Flip Card",
-    "category": "components",
-    "type": "registry:component",
-    "registryPath": "registry/effects/components/gsap-flip-card/registry.json",
-    "importPath": "@/components/effects/gsap-flip-card",
-    "target": "src/components/effects/gsap-flip-card"
   },
   {
     "name": "phantom-image-trail",
@@ -205,15 +169,6 @@
     "registryPath": "registry/effects/cursor/liquid-glass-cursor/registry.json",
     "importPath": "@/components/effects/liquid-glass-cursor",
     "target": "src/components/effects/liquid-glass-cursor"
-  },
-  {
-    "name": "dotted-trail",
-    "title": "Dotted Trail",
-    "category": "cursor",
-    "type": "registry:component",
-    "registryPath": "registry/effects/cursor/dotted-trail/registry.json",
-    "importPath": "@/components/effects/dotted-trail",
-    "target": "src/components/effects/dotted-trail"
   },
   {
     "name": "numeric-tunnel",
@@ -430,15 +385,6 @@
     "registryPath": "registry/effects/scroll/split-canvas/registry.json",
     "importPath": "@/components/effects/split-canvas",
     "target": "src/components/effects/split-canvas"
-  },
-  {
-    "name": "stack-spread",
-    "title": "Stack Spread",
-    "category": "scroll",
-    "type": "registry:component",
-    "registryPath": "registry/effects/scroll/stack-spread/registry.json",
-    "importPath": "@/components/effects/stack-spread",
-    "target": "src/components/effects/stack-spread"
   },
   {
     "name": "sticky-content-wrapper",
