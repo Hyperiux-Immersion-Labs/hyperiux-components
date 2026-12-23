@@ -31,6 +31,22 @@ npm publish --provenance --access public`.
 
 ## [Unreleased]
 
+## [1.2.1] - 2026-12-23
+
+### Security
+- `add` refuses to write through symlinks that lead outside the project.
+- Effect names are URL-encoded in registry and API requests, and registry
+  assets must be fetched over https.
+- Saving a token tightens permissions on an existing `~/.hyperiux` folder and
+  `auth.json`, so only your user can read them.
+
+### Fixed
+- The retry message no longer says "1h" for waits under an hour.
+
+### Changed
+- README: updated the effect lists and counts, and removed effects that are no
+  longer available.
+
 ## [1.2.0] - 2026-10-19
 
 ### Changed

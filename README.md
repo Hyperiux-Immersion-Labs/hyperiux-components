@@ -113,7 +113,7 @@ Interactive button treatments - fill sweeps, metallic sheens, shiny highlights, 
 `arrow-fill-button` · `link-button` · `metallic-button` · `scramble-link-button` · `shiny-button`
 
 ### Carousels
-Slider and carousel patterns beyond a plain swipe - arc paths, 3D flips, parallax strips, and zoom transitions.
+Slider and carousel patterns beyond a plain swipe - arc paths, 3D flips, and portal transitions.
 
 `arc-flow-carousel` · `dimensional-switch-slider` · `ellipse-carousel` · `orbit-flip-slider` · `portal-carousel` · [+more](https://vault.hyperiux.com/effects/carousels)
 
