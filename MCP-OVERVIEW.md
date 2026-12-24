@@ -8,7 +8,7 @@ For setup, tool reference, and client-specific configuration, see [MCP-DOCUMENTA
 
 ## What it is, in one sentence
 
-**`hyperiux-mcp-server` is an MCP (Model Context Protocol) server that teaches AI coding assistants what's actually in the Hyperiux Vault effect catalog - 180+ effects, 70+ free and 105+ Pro - so they can help you find, understand, and install the right effect without guessing.**
+**`hyperiux-mcp-server` is an MCP (Model Context Protocol) server that teaches AI coding assistants what's actually in the Hyperiux Vault effect catalog - 175+ effects, 70+ free and 105+ Pro - so they can help you find, understand, and install the right effect without guessing.**
 
 ## Why it exists
 
